@@ -1,0 +1,2 @@
+Secuencial: 5000 ms aprox.
+Con hilos: 1000 ms aprox.

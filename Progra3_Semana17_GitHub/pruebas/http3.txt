@@ -1,0 +1,3 @@
+GET /socio?id=abc
+HTTP 400
+{"error": "El id debe ser un numero: abc"}

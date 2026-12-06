@@ -1,0 +1,5 @@
+(200, '{"atendido_por": "pool-1-thread-1"}')
+(200, '{"atendido_por": "pool-1-thread-4"}')
+(200, '{"atendido_por": "pool-1-thread-3"}')
+(200, '{"atendido_por": "pool-1-thread-2"}')
+Tiempo: 1077 ms

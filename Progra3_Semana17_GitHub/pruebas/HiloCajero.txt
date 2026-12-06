@@ -1,0 +1,7 @@
+main sigue trabajando
+Caja B atiende cliente 1
+Caja A atiende cliente 1
+Caja A atiende cliente 2
+Caja B atiende cliente 2
+Caja A atiende cliente 3
+Caja B atiende cliente 3

@@ -1,0 +1,3 @@
+GET /socios
+HTTP 200
+[{"id": 1, "nombre": "Ana", "saldo": 175}, {"id": 2, "nombre": "Luis", "saldo": 250}, {"id": 3, "nombre": "Marta", "saldo": 80}]

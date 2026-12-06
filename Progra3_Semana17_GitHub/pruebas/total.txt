@@ -1,0 +1,3 @@
+GET /total
+HTTP 200
+{"socios": 3, "total": 505}

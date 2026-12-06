@@ -1,0 +1,3 @@
+GET /socio?id=9
+HTTP 404
+{"error": "No existe el socio 9"}
